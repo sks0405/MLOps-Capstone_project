@@ -1,5 +1,6 @@
 # local package
 -e .
+dagshub
 
 # external requirements
 click
